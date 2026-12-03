@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Rainwater butt and tank | Free calculator",
-    "description": "Size a rainwater butt or tank from your roof and local rainfall (France, Switzerland, Luxembourg). A practical guide to rainwater harvesting.",
+    "description": "Size a 1,000 L rainwater butt or a tank, above ground or buried, from your roof and local rainfall (France, Switzerland, Luxembourg).",
     "keywords": "rainwater butt, rainwater tank, rainwater harvesting, water butt, rainwater cistern, rainwater calculator, tank sizing",
     "featureList": [
       "Free sizing for a rainwater butt or tank",
@@ -30,6 +30,14 @@
       {
         "href": "#taille-cuve",
         "label": "Tank size"
+      },
+      {
+        "href": "#recuperateur-1000-l",
+        "label": "1,000 L butt"
+      },
+      {
+        "href": "#cuve-enterree",
+        "label": "Buried tank"
       },
       {
         "href": "#consommation-eau",
@@ -102,6 +110,67 @@
       "note": "Two 80 m² roofs do not need the same tank if one is in Luxembourg and the other in Valais. These ranges place the result; they do not replace it.",
       "cta": "Calculate my tank size"
     },
+    "butt1000": {
+      "title": "What is a 1,000 L rainwater butt for?",
+      "lead": "A 1,000 L butt is usually an above-ground tank under a downpipe. With this calculator’s method, that size appears when the 21-day reserve falls between 750 and 1,000 litres, then gets rounded up to the next common size. It is not a standard tank for a house. It is the result of one roof and one set of uses.",
+      "exampleTitle": "A worked example, using the calculator’s method",
+      "exampleIntro": "The assumptions are the form’s own: tiles at 0.9, filtration at 0.9, toilets at 25 L per person per day, laundry at 15 L per person per day, and the garden at 60 L per day for the household. The reserve is 21 days of whichever yearly volume is smaller, collectable water or demand. The 700 mm figure is only an input for the example. It does not describe a city: Open-Meteo replaces it with rainfall at the point you pick on the map.",
+      "setup": "A 30 m² tiled roof, 700 mm, one person, toilets and laundry. The garden is not ticked.",
+      "lines": [
+        "Collectable water = 30 × 700 × 0.9 × 0.9 = 17,010 L/year.",
+        "Demand = (25 + 15) × 365 = 14,600 L/year.",
+        "Demand is the smaller of the two. Reserve = 14,600 × 21 / 365 = 840 L.",
+        "840 L is above 750 L and not above 1,000 L, so the rounding gives 1,000 L."
+      ],
+      "reading": "Here, 1,000 L is 21 days of toilets and laundry for one person. The roof supplies 17,010 L over the year, a little more than the 14,600 L used, so demand is what sets the tank.",
+      "garden": "The calculator’s garden is a flat 60 L per day for the household, not per person. 21 days is 60 × 21 = 1,260 L, rounded to 1,500 L if the roof collects at least 60 × 365 = 21,900 L/year. A 1,000 L butt then covers 1,000 ÷ 60, a little under 17 days of that allowance, short of the 21 days aimed for. It still suits occasional watering.",
+      "check": "For your own roof, drop the point on the map and tick the uses you actually have. If the result shows 1,000 L, your 21-day reserve sits between 750 and 1,000 L.",
+      "calculatorLink": "Check this volume with the calculator"
+    },
+    "buried": {
+      "title": "Buried or above-ground rainwater tank, from 3,000 to 10,000 L",
+      "lead": "The calculator returns a volume in litres. It does not say whether the tank sits above ground or is buried. From 3,000 to 10,000 L, both exist. Service Public says a buried tank generally has a larger storage capacity, whether or not the system is connected inside the house.",
+      "sourceLabel": "Service Public, rainwater harvesting (France)",
+      "sourceHref": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31481",
+      "when": "An above-ground tank stays the simpler choice when the garden has the room, access from the street, and ground that can carry the tank once it is full. A buried tank becomes useful when the volume is large, especially around 5,000 or 10,000 L, and you want the garden kept clear. Nothing requires burial: if access and space are enough, an above-ground tank of several thousand litres is still possible. The price of the tank and of installation is not estimated here.",
+      "checksTitle": "Four things to check before choosing how it is installed",
+      "checks": [
+        {
+          "title": "Space and access",
+          "body": "The tank, and the machine that delivers it, have to reach the garden. Service Public recommends installing it preferably near the roof or the downpipes, so the water arrives without a detour. A buried tank also needs an excavation and access that stays usable for the filter and for maintenance. A passage that is too narrow often rules out burial, whatever volume the calculator shows."
+        },
+        {
+          "title": "The pump",
+          "body": "Water in a buried tank sits below the taps. Raising it to a watering can, toilets or a washing machine needs a pump and the power to run it. An above-ground tank can drain by gravity if the point of use is lower than the tank."
+        },
+        {
+          "title": "The overflow",
+          "body": "Once the tank is full, the surplus has to leave without flooding the excavation, a wall or the neighbouring ground. The overflow connects to the rainwater outlet allowed where you live. The volume on screen does not replace that outlet."
+        },
+        {
+          "title": "The volume, not the next size up",
+          "body": "A 10,000 L rainwater tank appears only when the raw 21-day reserve is above 7,500 L and not above 10,000 L. The step is 3,000 L from just over 2,500 L up to 3,000 L, 5,000 L from just over 4,000 L up to 5,000 L, and 7,500 L from just over 5,000 L up to 7,500 L. Buying larger than the figure shown stores water this method does not ask for."
+        }
+      ],
+      "casesTitle": "Three results, calculated with the same method",
+      "casesLead": "Tiles at 0.9, filtration at 0.9, 25 L and 15 L per person, garden at 60 L per day, 21-day reserve. Rainfall is an input, to be replaced by Open-Meteo. In all three cases the roof collects more than demand, so the tank follows the uses.",
+      "cases": [
+        {
+          "title": "3,000 L",
+          "body": "Two people, toilets, laundry and garden. A 100 m² roof, 800 mm. Collectable = 100 × 800 × 0.9 × 0.9 = 64,800 L/year. Demand = ((25 + 15) × 2 + 60) × 365 = 51,100 L/year. Reserve = 140 × 21 = 2,940 L, rounded to 3,000 L."
+        },
+        {
+          "title": "5,000 L",
+          "body": "Four people, same uses. A 120 m² roof, 900 mm. Collectable = 120 × 900 × 0.9 × 0.9 = 87,480 L/year. Demand = ((25 + 15) × 4 + 60) × 365 = 80,300 L/year. Reserve = 220 × 21 = 4,620 L, rounded to 5,000 L."
+        },
+        {
+          "title": "10,000 L",
+          "body": "Eight people, same uses: a large household or a small shared building, not a house of four. A 200 m² roof, 1,000 mm. Collectable = 200 × 1,000 × 0.9 × 0.9 = 162,000 L/year. Demand = ((25 + 15) × 8 + 60) × 365 = 138,700 L/year. Reserve = 380 × 21 = 7,980 L, rounded to 10,000 L."
+        }
+      ],
+      "close": "3,000, 5,000 or 10,000 L is the volume from the calculation, not a way of installing it. Above ground or buried comes next, with space, access, the pump and the overflow. Run the calculator on your own roof: the four-person example gives 5,000 L, not 10,000 L.",
+      "calculatorLink": "Calculate the volume before choosing the installation"
+    },
     "usage": {
       "title": "Water use per person and tank size",
       "lead": "Water use per person only matters here for the uses rainwater can cover. It does not tell you which tank to buy.",
@@ -165,7 +234,7 @@
           "answer": "Rainwater collected from a roof is not drinking water. In France, Service Public (page “Récupération de l'eau de pluie”, checked on 12 December 2025) distinguishes two cases. With no indoor connection: watering, outdoor cleaning, washing a vehicle at home, and a decorative fountain not meant for drinking. With a connection: toilets, floor washing and laundry. It is still forbidden to drink it, cook with it, wash dishes or wash yourself. The pipes must stay separate from drinking water, labelled “non-potable water”, and a connected system is declared at the town hall. That framework comes from decree no. 2024-796 and the order of 12 July 2024, which replaced the order of 21 August 2008. In Switzerland, watering and often toilets are accepted, but building rules depend on the canton and the municipality. In Luxembourg, garden use is common; use inside the house must stay separate from drinking water and follow municipal rules. The local water service is the reference. WaterPulse estimates a volume; it does not approve an installation."
         },
         {
-          "question": "Water butt, tank or cistern: which one?",
+          "question": "Rainwater butt, tank or cistern: which one?",
           "answer": "A water butt is usually an above-ground tank, from a few hundred litres to about 1,000 L, fed by a downpipe and meant mainly for the garden. A cistern is several thousand litres, often up to 10,000 L, sometimes buried, when toilets or a longer reserve come into play. The right choice is the volume the roof can fill and that you use before the water sits for too long."
         },
         {
