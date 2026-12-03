@@ -12,6 +12,9 @@ export default function HomeSeoSections() {
   const steps = t('homeSeo.how.steps', { returnObjects: true });
   const factors = t('homeSeo.sizing.factors', { returnObjects: true });
   const sizes = t('homeSeo.sizing.sizes', { returnObjects: true });
+  const buttLines = t('homeSeo.butt1000.lines', { returnObjects: true });
+  const buriedChecks = t('homeSeo.buried.checks', { returnObjects: true });
+  const buriedCases = t('homeSeo.buried.cases', { returnObjects: true });
   const usagePoints = t('homeSeo.usage.points', { returnObjects: true });
   const sources = t('homeSeo.usage.sources', { returnObjects: true });
   const faqItems = t('homeSeo.faq.items', { returnObjects: true });
@@ -20,6 +23,9 @@ export default function HomeSeoSections() {
   const safeSteps = Array.isArray(steps) ? steps : [];
   const safeFactors = Array.isArray(factors) ? factors : [];
   const safeSizes = Array.isArray(sizes) ? sizes : [];
+  const safeButtLines = Array.isArray(buttLines) ? buttLines : [];
+  const safeBuriedChecks = Array.isArray(buriedChecks) ? buriedChecks : [];
+  const safeBuriedCases = Array.isArray(buriedCases) ? buriedCases : [];
   const safeUsage = Array.isArray(usagePoints) ? usagePoints : [];
   const safeSources = Array.isArray(sources) ? sources : [];
   const safeFaq = Array.isArray(faqItems) ? faqItems : [];
@@ -157,6 +163,124 @@ export default function HomeSeoSections() {
           className="mt-5 inline-flex min-h-12 items-center rounded-2xl bg-sky-mid px-5 py-3 font-display text-sm font-bold text-white transition hover:bg-sky-deep focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-mid"
         >
           {t('homeSeo.sizing.cta')}
+        </a>
+      </section>
+
+      <section
+        id="recuperateur-1000-l"
+        aria-labelledby="home-seo-butt1000-title"
+        className="mx-auto mt-8 max-w-4xl px-4 sm:px-6"
+      >
+        <h2
+          id="home-seo-butt1000-title"
+          className="font-display text-2xl font-bold text-sky-deep sm:text-3xl"
+        >
+          {t('homeSeo.butt1000.title')}
+        </h2>
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-sky-deep/75 sm:text-base">
+          {t('homeSeo.butt1000.lead')}
+        </p>
+        <h3 className="mt-6 font-display text-lg font-bold text-sky-deep">
+          {t('homeSeo.butt1000.exampleTitle')}
+        </h3>
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-sky-deep/75 sm:text-base">
+          {t('homeSeo.butt1000.exampleIntro')}
+        </p>
+        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-sky-deep/75 sm:text-base">
+          {t('homeSeo.butt1000.setup')}
+        </p>
+        {safeButtLines.length > 0 && (
+          <ul className="mt-3 max-w-3xl space-y-2">
+            {safeButtLines.map((line) => (
+              <li key={line} className="text-sm leading-relaxed text-sky-deep/75 sm:text-base">
+                {line}
+              </li>
+            ))}
+          </ul>
+        )}
+        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-sky-deep/75 sm:text-base">
+          {t('homeSeo.butt1000.reading')}
+        </p>
+        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-sky-deep/75 sm:text-base">
+          {t('homeSeo.butt1000.garden')}
+        </p>
+        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-sky-deep/75 sm:text-base">
+          {t('homeSeo.butt1000.check')}
+        </p>
+        <a
+          href="#calculateur"
+          className="mt-4 inline-flex min-h-12 items-center font-semibold text-sky-mid underline-offset-2 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-mid"
+        >
+          {t('homeSeo.butt1000.calculatorLink')}
+        </a>
+      </section>
+
+      <section
+        id="cuve-enterree"
+        aria-labelledby="home-seo-buried-title"
+        className="mx-auto mt-8 max-w-4xl px-4 sm:px-6"
+      >
+        <h2
+          id="home-seo-buried-title"
+          className="font-display text-2xl font-bold text-sky-deep sm:text-3xl"
+        >
+          {t('homeSeo.buried.title')}
+        </h2>
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-sky-deep/75 sm:text-base">
+          {t('homeSeo.buried.lead')}
+        </p>
+        <p className="mt-2">
+          <a
+            href={t('homeSeo.buried.sourceHref')}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-12 items-center text-sm font-semibold text-sky-mid underline-offset-2 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-mid"
+          >
+            {t('homeSeo.buried.sourceLabel')}
+          </a>
+        </p>
+        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-sky-deep/75 sm:text-base">
+          {t('homeSeo.buried.when')}
+        </p>
+        <h3 className="mt-6 font-display text-lg font-bold text-sky-deep">
+          {t('homeSeo.buried.checksTitle')}
+        </h3>
+        <div className="mt-4 space-y-4">
+          {safeBuriedChecks.map((check) => (
+            <div key={check.title}>
+              <h3 className="font-display text-lg font-bold text-sky-deep">{check.title}</h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-sky-deep/70 sm:text-base">
+                {check.body}
+              </p>
+            </div>
+          ))}
+        </div>
+        <h3 className="mt-6 font-display text-lg font-bold text-sky-deep">
+          {t('homeSeo.buried.casesTitle')}
+        </h3>
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-sky-deep/75 sm:text-base">
+          {t('homeSeo.buried.casesLead')}
+        </p>
+        <div className="mt-4 space-y-4">
+          {safeBuriedCases.map((item) => (
+            <div key={item.title}>
+              <h3 className="font-display text-lg font-bold text-sky-deep">
+                {item.title}
+              </h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-sky-deep/70 sm:text-base">
+                {item.body}
+              </p>
+            </div>
+          ))}
+        </div>
+        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-sky-deep/75 sm:text-base">
+          {t('homeSeo.buried.close')}
+        </p>
+        <a
+          href="#calculateur"
+          className="mt-4 inline-flex min-h-12 items-center font-semibold text-sky-mid underline-offset-2 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-mid"
+        >
+          {t('homeSeo.buried.calculatorLink')}
         </a>
       </section>
 

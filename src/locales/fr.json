@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Récupérateur eau de pluie et cuve | Calcul gratuit",
-    "description": "Calculez un récupérateur ou une cuve d'eau de pluie selon la toiture et la pluie locale (France, Suisse, Luxembourg). Guide de récupération d'eau de pluie.",
+    "description": "Calculez un récupérateur d'eau de pluie de 1 000 L ou une cuve, hors sol ou enterrée, selon la toiture et la pluie locale (France, Suisse, Luxembourg).",
     "keywords": "récupérateur eau de pluie, cuve eau de pluie, récupération eau de pluie, calcul eau de pluie, citerne eau de pluie, dimensionnement cuve eau de pluie",
     "featureList": [
       "Calcul gratuit d'un récupérateur ou d'une cuve d'eau de pluie",
@@ -30,6 +30,14 @@
       {
         "href": "#taille-cuve",
         "label": "Taille de cuve"
+      },
+      {
+        "href": "#recuperateur-1000-l",
+        "label": "Récupérateur 1 000 L"
+      },
+      {
+        "href": "#cuve-enterree",
+        "label": "Cuve enterrée"
       },
       {
         "href": "#consommation-eau",
@@ -102,6 +110,67 @@
       "note": "Deux toitures de 80 m² n'appellent pas la même cuve si l'une est à Luxembourg et l'autre en Valais. Ces fourchettes situent le résultat, elles ne le remplacent pas.",
       "cta": "Calculer la taille de ma cuve"
     },
+    "butt1000": {
+      "title": "À quoi sert un récupérateur d'eau de pluie de 1 000 L ?",
+      "lead": "Un récupérateur de 1 000 L est en général une cuve hors sol sous une gouttière. Avec la méthode de ce calculateur, cette taille apparaît quand la réserve de 21 jours tombe entre 750 et 1 000 litres : le volume est ensuite arrondi à la taille courante juste au-dessus. Ce n'est pas la cuve type d'une maison. C'est le résultat d'un toit et d'usages précis.",
+      "exampleTitle": "Exemple calculé avec la méthode du calculateur",
+      "exampleIntro": "Les hypothèses sont celles du formulaire : tuiles à 0,9, filtration à 0,9, WC à 25 L par personne et par jour, lave-linge à 15 L par personne et par jour, jardin à 60 L par jour pour le foyer. La réserve est de 21 jours sur le plus petit des deux volumes annuels, l'eau collectable et les besoins. Les 700 mm servent d'entrée pour l'exemple. Ils ne décrivent pas une ville : Open-Meteo les remplace par la pluie du point choisi sur la carte.",
+      "setup": "Toit en tuiles de 30 m², 700 mm, une personne, WC et lave-linge. Le jardin n'est pas coché.",
+      "lines": [
+        "Eau collectable = 30 × 700 × 0,9 × 0,9 = 17 010 L/an.",
+        "Besoins = (25 + 15) × 365 = 14 600 L/an.",
+        "Le besoin est le plus petit des deux. Réserve = 14 600 × 21 / 365 = 840 L.",
+        "840 L dépasse 750 L sans dépasser 1 000 L, donc l'arrondi donne 1 000 L."
+      ],
+      "reading": "Ici, 1 000 L correspond à 21 jours de WC et de lave-linge pour une personne. Le toit fournit 17 010 L dans l'année, un peu plus que les 14 600 L utilisés, donc c'est bien le besoin qui fixe la cuve.",
+      "garden": "Le jardin du calculateur est un forfait de 60 L par jour pour le foyer, pas par personne. 21 jours font 60 × 21 = 1 260 L, arrondis à 1 500 L si le toit collecte au moins 60 × 365 = 21 900 L/an. Un récupérateur de 1 000 L couvre alors 1 000 ÷ 60, soit un peu moins de 17 jours de ce forfait, en dessous des 21 jours visés. Il reste adapté à un arrosage d'appoint.",
+      "check": "Pour votre cas, placez le toit sur la carte et cochez les usages réels. Si le résultat affiche 1 000 L, la réserve de 21 jours de votre projet est comprise entre 750 et 1 000 L.",
+      "calculatorLink": "Vérifier ce volume avec le calculateur"
+    },
+    "buried": {
+      "title": "Cuve d'eau de pluie enterrée ou hors sol, de 3 000 à 10 000 L",
+      "lead": "Le calculateur donne un volume en litres. Il ne dit pas si la cuve est hors sol ou enterrée. De 3 000 à 10 000 L, les deux existent. Service Public indique qu'une cuve enterrée a, en général, une plus grande capacité de stockage, que le récupérateur soit branché à la maison ou non.",
+      "sourceLabel": "Service Public, Récupération de l'eau de pluie",
+      "sourceHref": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31481",
+      "when": "La cuve hors sol reste la plus simple quand le jardin a la place, un accès depuis la rue et un sol capable de porter la cuve pleine. L'enterrée devient utile quand le volume est grand, surtout vers 5 000 ou 10 000 L, et que l'on veut garder le jardin dégagé. Rien n'oblige à enterrer : si l'accès et l'emprise suffisent, une cuve aérienne de plusieurs milliers de litres reste possible. Le prix de la cuve et de la pose n'est pas estimé ici.",
+      "checksTitle": "Quatre points à vérifier avant de choisir la pose",
+      "checks": [
+        {
+          "title": "La place et l'accès",
+          "body": "La cuve et l'engin qui la livre doivent atteindre le jardin. Service Public recommande de l'installer de préférence près de la toiture ou des gouttières, pour que l'eau arrive sans détour. Une cuve enterrée ajoute la fouille et un accès qui reste praticable pour le filtre et l'entretien. Un passage trop étroit écarte souvent l'enterrée, quel que soit le volume calculé."
+        },
+        {
+          "title": "La pompe",
+          "body": "L'eau d'une cuve enterrée est stockée sous les robinets. Pour monter jusqu'à un arrosoir, des WC ou un lave-linge, il faut une pompe et l'électricité qui l'alimente. Une cuve hors sol peut se vidanger par gravité si le point d'usage est plus bas qu'elle."
+        },
+        {
+          "title": "Le trop-plein",
+          "body": "Quand la cuve est pleine, l'excédent doit sortir sans noyer la fouille, un mur ou le terrain voisin. Le trop-plein se raccorde à l'exutoire d'eaux pluviales admis chez vous. Le volume affiché par le calculateur ne remplace pas cet exutoire."
+        },
+        {
+          "title": "Le volume, pas un cran au-dessus",
+          "body": "Une cuve de récupération d'eau de pluie de 10 000 L n'apparaît que si la réserve brute de 21 jours dépasse 7 500 L, sans dépasser 10 000 L. Le palier est 3 000 L entre plus de 2 500 L et 3 000 L, 5 000 L entre plus de 4 000 L et 5 000 L, 7 500 L entre plus de 5 000 L et 7 500 L. Choisir plus grand que le chiffre affiché stocke une eau que cette méthode ne demande pas."
+        }
+      ],
+      "casesTitle": "Trois résultats, calculés avec la même méthode",
+      "casesLead": "Tuiles à 0,9, filtration à 0,9, 25 L et 15 L par personne, jardin à 60 L par jour, réserve de 21 jours. La pluie est une valeur d'entrée, à remplacer par Open-Meteo. Dans les trois cas le toit collecte plus que les besoins, donc la cuve suit les usages.",
+      "cases": [
+        {
+          "title": "3 000 L",
+          "body": "Deux personnes, WC, lave-linge et jardin. Toit de 100 m², 800 mm. Collecte = 100 × 800 × 0,9 × 0,9 = 64 800 L/an. Besoins = ((25 + 15) × 2 + 60) × 365 = 51 100 L/an. Réserve = 140 × 21 = 2 940 L, arrondie à 3 000 L."
+        },
+        {
+          "title": "5 000 L",
+          "body": "Quatre personnes, mêmes usages. Toit de 120 m², 900 mm. Collecte = 120 × 900 × 0,9 × 0,9 = 87 480 L/an. Besoins = ((25 + 15) × 4 + 60) × 365 = 80 300 L/an. Réserve = 220 × 21 = 4 620 L, arrondie à 5 000 L."
+        },
+        {
+          "title": "10 000 L",
+          "body": "Huit personnes, mêmes usages : un grand foyer ou un petit collectif, pas une maison de quatre. Toit de 200 m², 1 000 mm. Collecte = 200 × 1 000 × 0,9 × 0,9 = 162 000 L/an. Besoins = ((25 + 15) × 8 + 60) × 365 = 138 700 L/an. Réserve = 380 × 21 = 7 980 L, arrondie à 10 000 L."
+        }
+      ],
+      "close": "3 000, 5 000 ou 10 000 L est le volume donné par le calcul, pas un mode de pose. Hors sol ou enterrée se décide ensuite, avec la place, l'accès, la pompe et le trop-plein. Relancez le calculateur avec votre toit : l'exemple à quatre personnes donne 5 000 L, pas 10 000 L.",
+      "calculatorLink": "Calculer le volume avant de choisir la pose"
+    },
     "usage": {
       "title": "Consommation d'eau par personne et taille de cuve",
       "lead": "La consommation d'eau par personne n'est utile ici que pour les usages que l'eau de pluie peut couvrir. Elle ne dit pas quelle cuve acheter.",
@@ -165,7 +234,7 @@
           "answer": "L'eau de pluie récupérée sur un toit n'est pas potable. En France, Service Public (fiche « Récupération de l'eau de pluie », vérifiée le 12 décembre 2025) distingue deux cas. Sans branchement intérieur : arrosage, nettoyage extérieur, lavage du véhicule au domicile, fontaine décorative non destinée à la boisson. Avec branchement : WC, lavage des sols et lavage du linge. Il reste interdit de la boire, de cuisiner, de faire la vaisselle ou de se laver. Le réseau doit être séparé de l'eau potable, signalé « eau non potable », et un récupérateur raccordé se déclare en mairie. Ce cadre vient du décret n° 2024-796 et de l'arrêté du 12 juillet 2024, qui ont remplacé l'arrêté du 21 août 2008. En Suisse, l'arrosage et souvent les WC sont admis, mais la construction dépend du canton et de la commune. Au Luxembourg, l'usage au jardin est courant ; un usage dans la maison doit rester séparé de l'eau potable et suivre le règlement communal. Le service des eaux local fait foi. WaterPulse estime un volume, il ne valide pas une installation."
         },
         {
-          "question": "Récupérateur, cuve ou citerne : que choisir ?",
+          "question": "Récupérateur, cuve ou citerne d'eau de pluie : que choisir ?",
           "answer": "Le récupérateur est en général une cuve hors sol, de quelques centaines de litres à environ 1 000 L, branchée sur une gouttière et surtout destinée au jardin. La citerne vise plusieurs milliers de litres, souvent jusqu'à 10 000 L, parfois enterrée, quand les WC ou une plus longue autonomie entrent en jeu. Le bon choix est le volume que le toit peut remplir et que vous utilisez avant que l'eau ne reste trop longtemps stagnante."
         },
         {

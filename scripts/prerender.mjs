@@ -26,6 +26,11 @@ const routes = [
       fr.homeSeo.intro.body,
       fr.homeSeo.sizing.title,
       fr.homeSeo.sizing.sizes[0].range,
+      fr.homeSeo.butt1000.title,
+      fr.homeSeo.butt1000.lines[0],
+      fr.homeSeo.buried.title,
+      fr.homeSeo.buried.cases[2].body,
+      fr.homeSeo.buried.checks[3].body,
       fr.homeSeo.faq.title,
       fr.homeSeo.usage.title,
       fr.homeSeo.faq.items[0].question,
@@ -170,7 +175,8 @@ function assertPage(route, html) {
     problems.push(`h1/body missing “${route.h1}”`);
   }
   for (const snippet of route.mustInclude) {
-    if (!text.includes(snippet) && !html.includes(snippet)) {
+    const normalized = String(snippet).replace(/[\u00a0\u202f]/g, ' ');
+    if (!text.includes(normalized) && !html.includes(snippet)) {
       problems.push(`missing content: ${snippet.slice(0, 72)}`);
     }
   }
